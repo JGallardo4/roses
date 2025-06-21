@@ -1,0 +1,5 @@
+.home-container {
+    .copy {
+        font-size : var(--fs-medium);
+    }
+}

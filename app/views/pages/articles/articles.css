@@ -1,0 +1,21 @@
+.article-preview {
+    font-size : var(--fs-medium);
+
+    .article-preview__title, .article-preview__subtitle {
+        max-width : 45rem;
+    }
+
+    .article-preview__title {
+        font-size : var(--fs-large);
+        margin    : 0;
+    }
+
+    .article-preview__subtitle {
+        margin : 0;
+    }
+
+    .article-preview__date {
+        font-size : var(--fs-small);
+        margin    : 0 0 1rem 0;
+    }
+}

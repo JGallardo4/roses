@@ -1,0 +1,78 @@
+.navbar {
+    position : relative;
+
+    .navbar__links {
+        text-align      : right;
+        text-transform  : lowercase;
+        font-size       : var(--fs-medium);
+        display         : flex;
+        flex-direction  : row;
+        justify-content : flex-end;
+        position        : absolute;
+        top             : 0;
+        right           : 0;
+
+        & > nav {
+            display         : flex;
+            flex-direction  : row;
+            justify-content : flex-end;
+
+            & > ul {
+                margin-top       : 0.5rem;
+                display          : flex;
+                flex-direction   : column;
+                gap              : 1rem;
+                align-items      : flex-end;
+                flex-wrap        : wrap;
+                background-color : var(--main-background-color);
+                padding          : 1rem;
+                border           : solid 3px var(--brand-background-color);
+                position         : absolute;
+                right            : 0;
+                top              : 100%;
+                z-index          : 1;
+            }
+        }
+    }
+
+    .navbar__content {
+        background-image : url("header/key_2.svg");
+        background-size  : cover;
+        aspect-ratio     : 1331 / 227.410;
+
+        .navbar__logo {
+            aspect-ratio  : 200 / 54.85;
+            width         : 31.07%;
+            height        : 100%;
+            display       : grid;
+            place-content : center;
+
+            svg {
+                width     : 15vw;
+                max-width : 185px;
+                height    : auto;
+                margin    : auto auto;
+            }
+        }
+    }
+
+    @media (max-width : 1000px) {
+        .navbar__links {
+            top : 100% !important;
+        }
+
+        .navbar__content {
+            background-image : url("header/mobile_key.svg");
+            aspect-ratio     : 361 / 80.38;
+        }
+
+        .navbar__logo {
+            width : 41.237% !important;
+
+            svg {
+                width     : 30vw !important;
+                max-width : unset !important;
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+.article {
+    display               : grid;
+    grid-template-areas   : "header  toc"
+                            "content toc";
+    grid-template-columns : 2fr 1fr;
+    grid-template-rows    : auto 1fr;
+    gap                   : 1rem;
+
+    @media (max-width : 1200px) {
+        grid-template-areas   : "header"
+                                "toc"
+                                "content";
+        grid-template-columns : minmax(0, var(--line-length));
+        grid-template-rows    : auto auto 1fr;
+        width                 : fit-content;
+
+        .article__toc {
+            position : unset !important;
+        }
+    }
+
+    .article__header {
+        grid-area      : header;
+        max-width      : var(--line-length);
+        margin-bottom  : 3rem;
+        border-bottom  : 1px solid var(--ui-color);
+        padding-bottom : 2rem;
+
+        .back-link {
+            display       : block;
+            margin-bottom : 1rem;
+        }
+
+        .article__title {
+            font-weight : 500;
+            line-height : 1;
+            font-size   : var(--fs-xxxlarge);
+            margin      : var(--fs-small) 0;
+            color       : var(--title-color);
+        }
+
+        .article__subtitle {
+            margin : 1rem 0;
+        }
+
+        .article__detail {
+            font-weight : 400;
+            font-size   : var(--fs-small);
+            line-height : 1.5;
+            color       : var(--ui-color);
+        }
+
+        .article__author {
+            font-weight : bold;
+            font-size   : var(--fs-small);
+            color       : var(--title-color);
+        }
+    }
+
+    .article__toc {
+        grid-area : toc;
+        position  : sticky;
+        top       : 5rem;
+        height    : fit-content;
+        font-size : var(--fs-small);
+        filter    : opacity(70%);
+
+        &:hover, &:focus, &:active {
+            filter : opacity(1);
+        }
+    }
+
+    .article__content {
+        grid-area : content;
+        max-width : var(--line-length);
+    }
+}

@@ -1,0 +1,33 @@
+.subtitle {
+    font-size: var(--fs-medium);
+}
+
+.contact-form {
+    .contact-form__main {
+        margin: 0 auto;
+        max-width: 33rem;
+        display: flex;
+        justify-content: stretch;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+
+            label {
+                font-size: var(--fs-small);
+            }
+
+            input, textarea {
+                width: 100%;
+                font-size: var(--fs-medium);
+            }
+
+            input {
+                height: 3rem;
+            }
+        }
+    }
+}

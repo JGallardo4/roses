@@ -1,0 +1,56 @@
+.about {
+    .staff-member {
+        .header {
+            height                : 20rem;
+            background-size       : cover;
+            background-position-y : 36%;
+            border                : black solid 3px;
+            position              : relative;
+
+            .info {
+                position : absolute;
+                bottom   : 0;
+                right    : 0;
+
+                .name {
+                    color            : var(--brand-foreground-color);
+                    background-color : var(--brand-background-color);
+                    font-size        : var(--fs-large);
+                    margin           : 0;
+                    padding          : 0.5rem;
+
+                    &::selection {
+                        color            : var(--text-color) !important;
+                        background-color : var(--main-background-color) !important;
+                    }
+                }
+
+                .description {
+                    color            : var(--brand-background-color);
+                    background-color : var(--brand-foreground-color);
+                    font-size        : var(--fs-medium);
+                    margin           : 0;
+                    padding          : 0.5rem;
+
+                    &::selection {
+                        color            : var(--text-color) !important;
+                        background-color : var(--main-background-color) !important;
+                    }
+                }
+            }
+        }
+
+    }
+
+    .juan-header {
+        background-image : url("about/juan_green.webp");
+
+        &:hover {
+            background-image : url("about/juan_normal.webp");
+        }
+
+        @media (max-width : 600px) {
+            background-image : url("about/juan_normal.webp");
+        }
+    }
+}
